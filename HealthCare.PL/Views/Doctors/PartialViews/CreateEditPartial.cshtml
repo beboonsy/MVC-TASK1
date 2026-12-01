@@ -1,0 +1,22 @@
+@model DoctorViewModel
+
+<input hidden="hidden" asp-for="ImageName" />
+<div class="form-group">
+    <label asp-for="Name"></label>
+    <input class="form-control" asp-for="Name" />
+    <span class="text-danger" asp-validation-for="Name"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Specialization"></label>
+    <input class="form-control" asp-for="Specialization" />
+    <span class="text-danger" asp-validation-for="Specialization"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Image"></label>
+    <input class="form-control" asp-for="Image" accept=".jpg,.jpeg,.png,.gif,.webp" />
+    <span class="text-danger" asp-validation-for="Image"></span>
+    @if (!string.IsNullOrEmpty(Model.ImageName))
+    {
+        <img src="~/Files/Images/@Model.ImageName" class="rounded mt-2" style="width:100px;height:100px;object-fit:cover;" alt="@Model.Name" />
+    }
+</div>

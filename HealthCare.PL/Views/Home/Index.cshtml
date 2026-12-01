@@ -1,0 +1,41 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center mt-4">
+    <h1 class="display-4">HealthCare Management</h1>
+    <p class="lead text-muted">Doctors, patients and appointments in one place.</p>
+</div>
+
+<div class="row mt-4 text-center">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <i class="fa-solid fa-user-doctor fa-3x text-primary mb-3"></i>
+                <h5 class="card-title">Doctors</h5>
+                <p class="card-text">Manage doctors, their specializations and photos.</p>
+                <a class="btn btn-primary" asp-controller="Doctors" asp-action="Index">Open</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <i class="fa-solid fa-bed-pulse fa-3x text-success mb-3"></i>
+                <h5 class="card-title">Patients</h5>
+                <p class="card-text">Register and update patient records.</p>
+                <a class="btn btn-success" asp-controller="Patients" asp-action="Index">Open</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <i class="fa-solid fa-calendar-check fa-3x text-danger mb-3"></i>
+                <h5 class="card-title">Appointments</h5>
+                <p class="card-text">Book appointments between patients and doctors.</p>
+                <a class="btn btn-danger" asp-controller="Appointments" asp-action="Index">Open</a>
+            </div>
+        </div>
+    </div>
+</div>

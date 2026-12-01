@@ -1,0 +1,16 @@
+@model DoctorViewModel
+
+@if (!string.IsNullOrEmpty(Model.ImageName))
+{
+    <div class="mb-3">
+        <img src="~/Files/Images/@Model.ImageName" class="rounded" style="width:150px;height:150px;object-fit:cover;" alt="@Model.Name" />
+    </div>
+}
+<div class="form-group">
+    <label asp-for="Name"></label>
+    <input readonly class="form-control" asp-for="Name" />
+</div>
+<div class="form-group">
+    <label asp-for="Specialization"></label>
+    <input readonly class="form-control" asp-for="Specialization" />
+</div>
